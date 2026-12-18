@@ -1,0 +1,105 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+   
+    align-items: center;
+    height: 100vh;
+}
+.form{
+    width: 440px;
+    height: auto;
+    background-color: #111111;
+    padding: 32px;
+    color: white;
+    gap:32px;
+    border: 1px dashed #FFFFFF;
+    
+    
+    
+}
+
+.form h3{
+     text-align: center;
+     font-weight: 500;
+}
+.form p{
+    text-align: center;
+}
+.name input{
+    width: 100%;
+    background-color: #000000;
+    border:1px dashed #FFFFFF;
+    border-radius: 12px;
+    padding: 12px 14px;
+    color: white;
+}
+.email{
+    margin-top: 16px;
+}
+.email input{
+    
+     width: 100%;
+    background-color: #000000;
+    border:1px dashed #FFFFFF;
+    border-radius: 12px;
+    padding: 12px 14px;
+     color: white;
+}
+.phone{
+    margin-top: 16px;
+}
+.phone input{
+    
+     width: 100%;
+    background-color: #000000;
+    border:1px dashed #FFFFFF;
+    border-radius: 12px;
+    padding: 12px 14px;
+     color: white;
+}
+.pass{
+    margin-top: 16px;
+}
+.pass input{
+    
+     width: 100%;
+    background-color: #000000;
+    border:1px dashed #FFFFFF;
+    border-radius: 12px;
+    padding: 12px 14px;
+     color: white;
+}
+.address{
+    margin-top: 16px;
+}
+.address textarea{
+    width: 100%;
+     background-color: #000000;
+    border:1px dashed #FFFFFF;
+    border-radius: 12px;
+    padding: 12px 14px;
+     color: white;
+}
+.form button{
+    width: 100%;
+    text-align: center;
+    background-color: white;
+    color: black;
+    padding: 12px 14px;
+    margin-top: 16px;
+}
+.form button:hover{
+    background-color: #E5E5E5;
+    cursor: pointer;
+}
